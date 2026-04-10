@@ -1,0 +1,31 @@
+# OMX / local agent state
+.codex
+.omx/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Local stray files
+Novo(a) Documento de Texto.txt
+
+# Distribution binaries at repository root (not versioned)
+Start Moodle.exe
+Stop Moodle.exe
+
+# Server tree: keep only Moodle source (+ agent instructions)
+server/*
+!server/moodle/
+!server/moodle/**
+!server/AGENTS.md
+
+# Sensitive/local environment config
+server/moodle/config.php
+server/moodle/config.local.php
+
+# Runtime/generated files
+*.log
+server/moodle/node_modules/
+server/moodle/vendor/
